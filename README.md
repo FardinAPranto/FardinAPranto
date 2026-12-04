@@ -1,155 +1,216 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=280&section=header&text=Fardin%20Alam%20Pranto&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Founder%20%26%20CEO%20@%20Fardinium%20Innovations&descAlignY=55&descAlign=50" width="100%">
 </div>
-
 <div align="center">
-  <h3>👨‍💻 Software Engineer | Quantum Architect | Founder</h3>
-  <p>
-    <b>Founder & CEO of <a href="https://fardiniuminnovations.com">Fardinium Innovations</a></b><br>
-    Based in <b>Comilla, Bangladesh 🇧🇩</b> | Decrypting the Universe via Code
-  </p>
+[!Typing SVG](https://git.io/typing-svg)
+<img src="mascot.png" alt="Finn — the Fardinium mascot" width="220">
+👋 Hi, I'm Fardin Alam Pranto — and this is Finn, my coding companion
+Founder & CEO of Fardinium Innovations<br>
+Based in Cumilla, Bangladesh 🇧🇩 | Building world-class software from Bangladesh, for the world
+[!LinkedIn](https://www.linkedin.com/in/fardin-alam-pranto/)
+[!Company](https://fardiniuminnovations.com)
+[!Email](mailto:fardinalam522@gmail.com)
+[!Facebook](https://facebook.com/fardin.a.pranto)
 </div>
 
-<div align="center">
-  <a href="https://linkedin.com/in/fardin-alam-pranto-b5311b23"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://fardiniuminnovations.com"><img src="https://img.shields.io/badge/Company-101010?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="mailto:contact@fardiniuminnovations.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://facebook.com/fardin.alam.p"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-</div>
+💻 About Me — In Code
+const fardin = {
+  role: "Founder & CEO, Fardinium Innovations",
+  location: "Cumilla, Bangladesh",
+  experience: "Software development since 2017",
+  founded: "Fardinium Innovations (2019)",
+  delivered: "1200+ projects for clients worldwide",
+  focus: ["Websites", "Android & iOS Apps", "E-commerce", "AI Products", "Business Automation"],
+  team: "30-member personal AI team",
+  motto: "Dream big. Start small. Act now."
+};
+I'm a software engineer and technology entrepreneur working in software development since 2017. I founded Fardinium Innovations in 2019 — a software & IT company building websites, Android & iOS apps, e-commerce platforms, business automation systems, and AI-powered products for clients in Bangladesh and abroad.
+🔭 Currently building TradeQuote Pro (in Play Store review), LIMU AI, Bit, and the unified Fardinium Innovations Platform
+🌱 1200+ freelance and custom client projects delivered since 2017
+🤖 Leading a 30-member personal AI team — one specialist for every job: engineering, review, design, content, QA, research & legal
+💬 Ask me about Flutter, Laravel, Android, AI Integration, E-commerce
+📫 Reach me at fardinalam522@gmail.com
+⚡ Fun fact: I run a software company from my hometown in Cumilla — no big-city office needed
 
----
+🎓 Education & Career
+Year
+Milestone
+2017
+Started working in software development
+2019
+Founded Fardinium Innovations
+—
+BSc in CSE — CCN University of Science and Technology
+—
+HSC in Science — Korerpar Ideal College
+—
+SSC in Science — Bangora UL High School
+2026
+1200+ projects delivered · TradeQuote Pro submitted to Play Store
 
-### 📊 Skill Proficiency (Text-Based Bars)
-
-<table align="center" border="0">
-  <tr>
-    <th width="20%">Tech / Tool</th>
-    <th width="30%">Usage Level</th>
-    <th width="20%">Tech / Tool</th>
-    <th width="30%">Usage Level</th>
-  </tr>
-  <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=flutter" /> <b>Flutter</b></td>
-    <td>██████████ 95%</td>
-    <td><img width="20" src="https://skillicons.dev/icons?i=java" /> <b>Java</b></td>
-    <td>█████████░ 90%</td>
-  </tr>
-  <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=python" /> <b>Python</b></td>
-    <td>████████░░ 85%</td>
-    <td><img width="20" src="https://skillicons.dev/icons?i=androidstudio" /> <b>Android Studio</b></td>
-    <td>██████████ 95%</td>
-  </tr>
-  <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=firebase" /> <b>Firebase</b></td>
-    <td>████████░░ 85%</td>
-    <td><img width="20" src="https://skillicons.dev/icons?i=django" /> <b>Django</b></td>
-    <td>████████░░ 80%</td>
-  </tr>
-  <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=vscode" /> <b>VS Code</b></td>
-    <td>█████████░ 90%</td>
-     <td><img width="20" src="https://skillicons.dev/icons?i=pycharm" /> <b>PyCharm</b></td>
-    <td>████████░░ 80%</td>
-  </tr>
-  <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=js" /> <b>JavaScript</b></td>
-    <td>███████░░░ 75%</td>
-    <td><img width="20" src="https://skillicons.dev/icons?i=php" /> <b>PHP</b></td>
-    <td>██████░░░░ 60%</td>
-  </tr>
-   <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=mysql" /> <b>MySQL</b></td>
-    <td>███████░░░ 70%</td>
-    <td><img width="20" src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" /> <b>Git/GitHub</b></td>
-    <td>████████░░ 85%</td>
-  </tr>
-   <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=html" /> <b>HTML/XML</b></td>
-    <td>████████░░ 80%</td>
-    <td><img width="20" src="https://skillicons.dev/icons?i=tailwind" /> <b>Tailwind</b></td>
-    <td>███████░░░ 75%</td>
-  </tr>
-   <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=figma" /> <b>Figma</b></td>
-    <td>███████░░░ 75%</td>
-    <td><img width="20" src="https://skillicons.dev/icons?i=ps" /> <b>Photoshop</b></td>
-    <td>██████░░░░ 65%</td>
-  </tr>
-   <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=pr" /> <b>Premiere Pro</b></td>
-    <td>███████░░░ 70%</td>
-    <td><img width="20" src="https://skillicons.dev/icons?i=ai" /> <b>Illustrator</b></td>
-    <td>██████░░░░ 60%</td>
-  </tr>
-   <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=aws" /> <b>AWS</b></td>
-    <td>█████░░░░░ 50%</td>
-    <td><img width="20" src="https://skillicons.dev/icons?i=wordpress" /> <b>WordPress</b></td>
-    <td>█████░░░░░ 55%</td>
-  </tr>
-    <tr>
-    <td><img width="20" src="https://skillicons.dev/icons?i=blender" /> <b>Blender</b></td>
-    <td>███░░░░░░░ 30%</td>
-    <td><img width="20" src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Microsoft_Office_logo_%282019%E2%80%93present%29.svg" /> <b>MS Office</b></td>
-    <td>█████░░░░░ 50%</td>
-  </tr>
-</table>
-
+🛠️ Tech Stack
+<details open>
+<summary><b>📱 Mobile & Languages</b></summary>
 <br>
-
 <div align="center">
-  <h3>🌍 Connect with me</h3>
-  <a href="https://facebook.com/fardin.alam.p"><img src="https://skillicons.dev/icons?i=facebook" width="35" /></a>
-  <a href="https://linkedin.com/in/fardin-alam-pranto-b5311b23"><img src="https://skillicons.dev/icons?i=linkedin" width="35" /></a>
-  <a href="https://www.youtube.com/c/fardinalampranto1394"><img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" width="35" /></a>
-  <a href="https://instagram.com/fardin.alam.pranto"><img src="https://skillicons.dev/icons?i=instagram" width="35" /></a>
-  <a href="https://twitter.com/fardinalam522"><img src="https://skillicons.dev/icons?i=twitter" width="35" /></a>
-  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/TikTok_icon_black.svg/2048px-TikTok_icon_black.svg.png" width="30" /></a>
-  <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/WhatsApp.svg/2048px-WhatsApp.svg.png" width="35" /></a>
+!Flutter
+!Dart
+!Kotlin
+!Java
+!Android Studio
+!Python
+!PHP
+!JavaScript
+!HTML
+</div>
+</details>
+<details open>
+<summary><b>🌐 Web & Backend</b></summary>
+<br>
+<div align="center">
+!Laravel
+!Next.js
+!React
+!WordPress
+!Tailwind
+!Django
+!FastAPI
+!Firebase
+!PostgreSQL
+!MySQL
+</div>
+</details>
+<details open>
+<summary><b>🎨 Design, AI & Tools</b></summary>
+<br>
+<div align="center">
+!Figma
+!Git
+!GitHub
+!VS Code
+!Docker
+</div>
+AI tools I work with: ChatGPT · Google Gemini · Claude · ElevenLabs
+</details>
+
+🤖 My AI Team — 30 Specialists, One Mission
+I don't work alone — a personal AI team of 30 specialists builds with me, each focused on one craft:
+Role
+Focus
+Lead Engineer & CTO — Muse
+Architecture, engineering, strategy & operations
+Senior Reviewer & CI Fixer — Claude
+Code review, bug fixing & CI pipelines
+Legal Advisor — Kaniz Nusrat
+Legal review & compliance
+Curriculum Reviewer — Rimi
+Learning content & course quality
+Engineering specialists
+Laravel · Flutter · Android · Web · AI integration
+Creative specialists
+UI/UX design · Content · Video · Brand
+Quality specialists
+Testing · QA · Security review
+Growth specialists
+SEO · Marketing · Client research
+
+🔥 Currently Building
+Project
+What it is
+Status
+TradeQuote Pro
+Paid Android app for tradespeople — quotes & invoices with PDF, offline-first
+🚀 In Play Store Review
+FI CONNECT — Fardinium Innovations Ecosystem
+All-in-one platform: Services, LMS, Marketplace, LIMU AI, Blood Donation, Community, Messaging & Project Management
+🛠️ In Development
+LIMU AI
+AI assistant & agent platform — GPT + Gemini orchestration, subscriptions, automation
+🛠️ In Development
+Bit
+Bilingual Bangla-English gamified programming learning platform
+🛠️ In Development
+EDGE — Blood Donation & Lifeline
+Blood donation management: donor matching, requests, privacy-first contact
+🛠️ In Development
+XOMAJ
+Unified digital ecosystem — social, academy, marketplace, wallet & more
+💡 Concept
+
+🏆 Featured Work
+Project
+What it is
+Sobuj Juri
+Online grocery & fresh food delivery app (Java, XML, Firebase)
+Souq Jumla
+Saudi wholesale e-commerce app — Arabic/English, RTL, SAR (Kotlin, Jetpack Compose, PHP, MySQL)
+Pranto-Verse
+WhatsApp-clone Android app (Java, XML, Firebase)
+StaffFlow
+Android staff & workforce management app (Java)
+Merchant
+Merchant operations app — orders & payment tracking (Java)
+Kite Password Generator
+Secure password generator app for Android
+Full portfolio: 43 projects on LinkedIn
+
+🏆 Major Projects
+Project Name
+Domain
+Description
+Status
+FI Ecosystem
+Platform
+Tech ecosystem for Freelancers & Students.
+🟢 Production
+Cumilla e-sheba
+GovTech
+Digital service platform for Cumilla.
+🟢 Live
+Quakely
+Disaster AI
+Algorithmic earthquake alert system.
+🛠️ In-Dev
+Project Trinity
+AI Core
+Next-gen AI business logic automation.
+🟡 Beta
+
+📊 GitHub Stats
+<div align="center">
+!Fardin's GitHub stats
+!Top Languages
+!GitHub Streak
+!Contribution Snake
 </div>
 
----
-
-### 🏆 Major Projects
-
-| Project Name | Domain | Description | Status |
-| :--- | :--- | :--- | :--- |
-| **FI Ecosystem** | *Platform* | Tech ecosystem for Freelancers & Students. | 🟢 **Production** |
-| **Cumilla e-sheba** | *GovTech* | Digital service platform for Cumilla. | 🟢 **Live** |
-| **Quakely** | *Disaster AI* | Algorithmic earthquake alert system. | 🛠️ **In-Dev** |
-| **Project Trinity** | *AI Core* | Next-gen AI business logic automation. | 🟡 **Beta** |
-
----
-
-### 📊 Engineering Metrics
-
+🌍 Connect with me
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FardinAPranto&show_icons=true&theme=radical&hide_border=false&include_all_commits=true" height="180" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=FardinAPranto&show_icons=true&locale=en&layout=compact&theme=radical&hide_border=false" height="180" alt="languages graph" />
+[!Facebook](https://facebook.com/fardin.a.pranto)
+[!LinkedIn](https://www.linkedin.com/in/fardin-alam-pranto/)
+[!Instagram](https://instagram.com/fardin.alam.pranto)
+[!X](https://x.com/fardinTP)
+[!YouTube](https://www.youtube.com/@fardin.alam.pranto)
+[!TikTok](https://www.tiktok.com/@fardin.alam.pranto)
 </div>
 
----
-
 <div align="center">
-  <h2>🌟 Favorite Quotes</h2>
-  <p>
-    <i>"The only way to do great work is to love what you do"</i> 💡
-  </p>
-  <p>
-    <i>"Opportunities don't happen. You create them"</i> 🚀
-  </p>
-  <p>
-    <i>"Dream big. Start small. Act now"</i> 🌟
-  </p>
-  
-  <br>
-  
-  <p>👀 <b>Total Profile Visitors</b></p>
-  <a href="https://github.com/FardinAPranto">
-    <img src="https://komarev.com/ghpvc/?username=FardinAPranto&label=Views&color=0e75b6&style=for-the-badge" alt="views" />
-  </a>
-  
-  <br><br>
-  <p>© 2025 Fardin Alam Pranto. All Rights Reserved.</p>
+<h2>🌟 Favorite Quotes</h2>
+<p>
+  <i>"The only way to do great work is to love what you do"</i> 💡
+</p>
+<p>
+  <i>"Opportunities don't happen. You create them"</i> 🚀
+</p>
+<p>
+  <i>"Dream big. Start small. Act now"</i> 🌟
+</p>
+<br>
+<p>👀 <b>Total Profile Visitors</b></p>
+<a href="https://github.com/FardinAPranto">
+  <img src="https://komarev.com/ghpvc/?username=FardinAPranto&label=Views&color=0e75b6&style=for-the-badge" alt="views" />
+</a>
+<br><br>
+“Dream big. Start small. Act now.” 🚀
+© 2026 Fardin Alam Pranto · Founder & CEO, Fardinium Innovations
 </div>

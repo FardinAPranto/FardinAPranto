@@ -1,0 +1,38 @@
+# Contribution Snake — generates the snake SVG for the profile README
+#
+# HOW TO USE: add this file to the repo at .github/workflows/snake.yml,
+# then run it once from the Actions tab ("Contribution Snake" -> Run workflow).
+# It commits github-contribution-grid-snake.svg to the `output` branch,
+# which the README already references:
+#   https://raw.githubusercontent.com/FardinAPranto/FardinAPranto/output/github-contribution-grid-snake.svg
+# No personal token needed — uses the built-in GITHUB_TOKEN.
+
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # every day at midnight UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: FardinAPranto
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push snake to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

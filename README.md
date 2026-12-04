@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=240&section=header&text=Fardin%20Alam%20Pranto&fontSize=72&animation=fadeIn&fontAlignY=38&desc=Founder%20%26%20CEO%20%40%20Fardinium%20Innovations&descAlignY=62&descAlign=50" width="100%">
+  <img src="header.jpg" alt="Fardin Alam Pranto — Founder & CEO, Fardinium Innovations" width="100%">
 </div>
 
 <div align="center">

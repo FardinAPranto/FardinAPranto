@@ -1,36 +1,35 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=280&section=header&text=Fardin%20Alam%20Pranto&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Founder%20%26%20CEO%20@%20Fardinium%20Innovations&descAlignY=55&descAlign=50" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=240&section=header&text=Fardin%20Alam%20Pranto&fontSize=72&animation=fadeIn&fontAlignY=38&desc=Founder%20%26%20CEO%20%40%20Fardinium%20Innovations&descAlignY=62&descAlign=50" width="100%">
 </div>
 <div align="center">
 [!Typing SVG](https://git.io/typing-svg)
-<img src="mascot.png" alt="Finn — the Fardinium mascot" width="220">
-👋 Hi, I'm Fardin Alam Pranto — and this is Finn, my coding companion
-Founder & CEO of Fardinium Innovations<br>
-Based in Cumilla, Bangladesh 🇧🇩 | Building world-class software from Bangladesh, for the world
+Software Engineer · Founder & CEO, Fardinium Innovations<br>
+Cumilla, Bangladesh 🇧🇩 · Building world-class software from Bangladesh, for the world
 [!LinkedIn](https://www.linkedin.com/in/fardin-alam-pranto/)
 [!Company](https://fardiniuminnovations.com)
 [!Email](mailto:fardinalam522@gmail.com)
 [!Facebook](https://facebook.com/fardin.a.pranto)
 </div>
 
-💻 About Me — In Code
-const fardin = {
-  role: "Founder & CEO, Fardinium Innovations",
-  location: "Cumilla, Bangladesh",
-  experience: "Software development since 2017",
-  founded: "Fardinium Innovations (2019)",
-  delivered: "1200+ projects for clients worldwide",
-  focus: ["Websites", "Android & iOS Apps", "E-commerce", "AI Products", "Business Automation"],
-  team: "30-member personal AI team",
-  motto: "Dream big. Start small. Act now."
-};
-I'm a software engineer and technology entrepreneur working in software development since 2017. I founded Fardinium Innovations in 2019 — a software & IT company building websites, Android & iOS apps, e-commerce platforms, business automation systems, and AI-powered products for clients in Bangladesh and abroad.
-🔭 Currently building TradeQuote Pro (in Play Store review), LIMU AI, Bit, and the unified Fardinium Innovations Platform
-🌱 1200+ freelance and custom client projects delivered since 2017
-🤖 Leading a 30-member personal AI team — one specialist for every job: engineering, review, design, content, QA, research & legal
-💬 Ask me about Flutter, Laravel, Android, AI Integration, E-commerce
-📫 Reach me at fardinalam522@gmail.com
-⚡ Fun fact: I run a software company from my hometown in Cumilla — no big-city office needed
+👋 About Me
+I'm Fardin Alam Pranto, a software engineer and technology entrepreneur working in software development since 2017. In 2019 I founded Fardinium Innovations — a software & IT company that designs, builds, and ships websites, Android & iOS apps, e-commerce platforms, business automation systems, and AI-powered products for clients in Bangladesh and abroad.
+My work is simple to describe and hard to do well: take a business problem, build the right software for it, and keep it running. Since 2017 I have delivered 1200+ projects — from microfinance and pharmacy systems to NGO portals, school websites, POS systems, and marketplace apps.
+🔭 Currently building: TradeQuote Pro (in Play Store review), LIMU AI, Bit, and the unified Fardinium Innovations Platform
+🤖 Working style: AI-augmented — a 30-member personal AI team supports engineering, review, design, QA, research & legal, so every project gets senior-level attention
+💬 Ask me about: Flutter · Laravel · Android · AI Integration · E-commerce · Business Automation
+📫 Contact: fardinalam522@gmail.com
+
+
+Experience
+Software development since 2017
+Company
+Founder & CEO, Fardinium Innovations (2019–Present)
+Delivered
+1200+ projects for clients worldwide
+Portfolio
+43 projects on LinkedIn
+Location
+Cumilla, Bangladesh
 
 🎓 Education & Career
 Year
@@ -40,7 +39,7 @@ Started working in software development
 2019
 Founded Fardinium Innovations
 —
-BSc in CSE — CCN University of Science and Technology
+BSc in Computer Science & Engineering — CCN University of Science and Technology
 —
 HSC in Science — Korerpar Ideal College
 —
@@ -48,53 +47,41 @@ SSC in Science — Bangora UL High School
 2026
 1200+ projects delivered · TradeQuote Pro submitted to Play Store
 
+💼 What I Do
+Service
+What it covers
+Website Development
+Business, corporate & portfolio websites — fast, secure, SEO-ready
+Custom Software Development
+Tailored systems for real business workflows
+Android App Development
+Native & Flutter apps, Play Store ready
+iOS App Development
+iPhone & iPad apps
+E-commerce Solutions
+Stores, marketplaces & payment integration
+Business Automation
+POS, billing, accounting & workflow automation
+AI Integration
+AI-powered features, assistants & automation
+Learning Management Systems
+Courses, exams, certificates & student management
+SEO & Digital Solutions
+Search visibility, analytics & growth
+Custom Enterprise Software
+Large-scale systems for organizations
+
 🛠️ Tech Stack
-<details open>
-<summary><b>📱 Mobile & Languages</b></summary>
-<br>
-<div align="center">
-!Flutter
-!Dart
-!Kotlin
-!Java
-!Android Studio
-!Python
-!PHP
-!JavaScript
-!HTML
-</div>
-</details>
-<details open>
-<summary><b>🌐 Web & Backend</b></summary>
-<br>
-<div align="center">
-!Laravel
-!Next.js
-!React
-!WordPress
-!Tailwind
-!Django
-!FastAPI
-!Firebase
-!PostgreSQL
-!MySQL
-</div>
-</details>
-<details open>
-<summary><b>🎨 Design, AI & Tools</b></summary>
-<br>
-<div align="center">
-!Figma
-!Git
-!GitHub
-!VS Code
-!Docker
-</div>
+Mobile & Languages
+!Flutter !Dart !Kotlin !Java !Android Studio !Python !PHP !JavaScript !HTML
+Web & Backend
+!Laravel !Next.js !React !WordPress !Tailwind !Django !FastAPI !Firebase !PostgreSQL !MySQL
+Design, AI & Tools
+!Figma !Git !GitHub !VS Code !Docker
 AI tools I work with: ChatGPT · Google Gemini · Claude · ElevenLabs
-</details>
 
 🤖 My AI Team — 30 Specialists, One Mission
-I don't work alone — a personal AI team of 30 specialists builds with me, each focused on one craft:
+I work AI-augmented: a personal team of 30 AI specialists builds with me, each focused on one craft — so a project gets an engineer, a reviewer, a designer, a QA specialist, and a researcher, not just one pair of hands.
 Role
 Focus
 Lead Engineer & CTO — Muse
@@ -137,44 +124,41 @@ XOMAJ
 Unified digital ecosystem — social, academy, marketplace, wallet & more
 💡 Concept
 
-🏆 Featured Work
+🏆 Selected Work
 Project
 What it is
+Stack
 Sobuj Juri
-Online grocery & fresh food delivery app (Java, XML, Firebase)
+Online grocery & fresh food delivery app
+Java, XML, Firebase
 Souq Jumla
-Saudi wholesale e-commerce app — Arabic/English, RTL, SAR (Kotlin, Jetpack Compose, PHP, MySQL)
+Saudi wholesale e-commerce app — Arabic/English, RTL, SAR
+Kotlin, Jetpack Compose, PHP, MySQL
 Pranto-Verse
-WhatsApp-clone Android app (Java, XML, Firebase)
+WhatsApp-clone Android app
+Java, XML, Firebase
 StaffFlow
-Android staff & workforce management app (Java)
+Android staff & workforce management app
+Java
 Merchant
-Merchant operations app — orders & payment tracking (Java)
+Merchant operations app — orders & payment tracking
+Java
 Kite Password Generator
 Secure password generator app for Android
-Full portfolio: 43 projects on LinkedIn
-
-🏆 Major Projects
-Project Name
-Domain
-Description
-Status
-FI Ecosystem
-Platform
-Tech ecosystem for Freelancers & Students.
-🟢 Production
+Java
 Cumilla e-sheba
-GovTech
-Digital service platform for Cumilla.
-🟢 Live
+Digital service platform for Cumilla
+GovTech · Live
+FI Ecosystem
+Tech ecosystem for freelancers & students
+Platform · Production
 Quakely
-Disaster AI
-Algorithmic earthquake alert system.
-🛠️ In-Dev
+Algorithmic earthquake alert system
+Disaster AI · In-Dev
 Project Trinity
-AI Core
-Next-gen AI business logic automation.
-🟡 Beta
+Next-gen AI business logic automation
+AI Core · Beta
+Full portfolio: 43 projects on LinkedIn
 
 📊 GitHub Stats
 <div align="center">
@@ -211,6 +195,7 @@ Next-gen AI business logic automation.
   <img src="https://komarev.com/ghpvc/?username=FardinAPranto&label=Views&color=0e75b6&style=for-the-badge" alt="views" />
 </a>
 <br><br>
+<img src="mascot.png" alt="Finn — the Fardinium mascot" width="120">
 “Dream big. Start small. Act now.” 🚀
 © 2026 Fardin Alam Pranto · Founder & CEO, Fardinium Innovations
 </div>

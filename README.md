@@ -45,9 +45,9 @@ My work is simple to describe and hard to do well: **take a business problem, bu
 |---|---|
 | 2017 | Started working in software development |
 | 2019 | Founded **Fardinium Innovations** |
-| — | **BSc in Computer Science & Engineering** — CCN University of Science and Technology |
-| — | **HSC in Science** — Korerpar Ideal College |
-| — | **SSC in Science** — Bangora UL High School |
+| 2024 | **BSc in Computer Science & Engineering** — CCN University of Science and Technology |
+| 2019 | **HSC in Science** — Korerpar Ideal College |
+| 2017 | **SSC in Science** — Bangora UL High School |
 | 2026 | **1200+ projects delivered** · TradeQuote Pro submitted to Play Store |
 
 ---

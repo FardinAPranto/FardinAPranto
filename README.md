@@ -22,11 +22,11 @@ Cumilla, Bangladesh 🇧🇩 · Building world-class software from Bangladesh, f
 
 I'm **Fardin Alam Pranto**, a software engineer and technology entrepreneur working in software development **since 2017**. In **2019** I founded **Fardinium Innovations** — a software & IT company that designs, builds, and ships websites, Android & iOS apps, e-commerce platforms, business automation systems, and AI-powered products for clients in Bangladesh and abroad.
 
-My work is simple to describe and hard to do well: **take a business problem, build the right software for it, and keep it running.** Since 2017 I have delivered **1200+ projects** — from microfinance and pharmacy systems to NGO portals, school websites, POS systems, and marketplace apps.
+My work is simple to describe and hard to do well: **take a business problem, build the right software for it, and keep it running.** I don't just write code — I build products, from the first idea to launch and beyond. My expertise spans **full-stack web, Android & iOS apps, e-commerce, business automation, and AI-powered systems**. Since 2017 I have delivered **1200+ projects** — from microfinance and pharmacy systems to NGO portals, school websites, POS systems, and marketplace apps.
 
-- 🔭 **Currently building:** TradeQuote Pro (in Play Store review), LIMU AI, Bit, and the unified Fardinium Innovations Platform
-- 🤖 **Working style:** AI-augmented — a 30-member personal AI team supports engineering, review, design, QA, research & legal, so every project gets senior-level attention
-- 💬 **Ask me about:** Flutter · Laravel · Android · AI Integration · E-commerce · Business Automation
+- 🚀 **Built & shipped:** TradeQuote Pro, LIMU AI, Bit, and the unified Fardinium Innovations Platform
+- 🤖 **Working style:** AI-augmented — a 31-member team (my Co-Founder + 29 AI specialists, led by Muse) supports engineering, review, design, QA, research & legal, so every project gets senior-level attention
+- 💬 **Ask me about:** Flutter · Laravel · Android · AI Integration · E-commerce · Business Automation · REST APIs
 - 📫 **Contact:** fardinalam522@gmail.com
 
 | | |
@@ -45,9 +45,9 @@ My work is simple to describe and hard to do well: **take a business problem, bu
 |---|---|
 | 2017 | Started working in software development |
 | 2019 | Founded **Fardinium Innovations** |
-| 2024 | **BSc in Computer Science & Engineering** — CCN University of Science and Technology |
-| 2019 | **HSC in Science** — Korerpar Ideal College |
-| 2017 | **SSC in Science** — Bangora UL High School |
+| — | **BSc in Computer Science & Engineering** — CCN University of Science and Technology |
+| — | **HSC in Science** — Korerpar Ideal College |
+| — | **SSC in Science** — Bangora UL High School |
 | 2026 | **1200+ projects delivered** · TradeQuote Pro submitted to Play Store |
 
 ---
@@ -75,64 +75,69 @@ My work is simple to describe and hard to do well: **take a business problem, bu
 ![Flutter](https://skillicons.dev/icons?i=flutter) ![Dart](https://skillicons.dev/icons?i=dart) ![Kotlin](https://skillicons.dev/icons?i=kotlin) ![Java](https://skillicons.dev/icons?i=java) ![Android Studio](https://skillicons.dev/icons?i=androidstudio) ![Python](https://skillicons.dev/icons?i=python) ![PHP](https://skillicons.dev/icons?i=php) ![JavaScript](https://skillicons.dev/icons?i=js) ![HTML](https://skillicons.dev/icons?i=html)
 
 **Web & Backend**
-![Laravel](https://skillicons.dev/icons?i=laravel) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![WordPress](https://skillicons.dev/icons?i=wordpress) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Django](https://skillicons.dev/icons?i=django) ![FastAPI](https://skillicons.dev/icons?i=fastapi) ![Firebase](https://skillicons.dev/icons?i=firebase) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MySQL](https://skillicons.dev/icons?i=mysql)
+![Laravel](https://skillicons.dev/icons?i=laravel) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![React](https://skillicons.dev/icons?i=react) ![WordPress](https://skillicons.dev/icons?i=wordpress) ![Tailwind](https://skillicons.dev/icons?i=tailwind) ![Django](https://skillicons.dev/icons?i=django) ![FastAPI](https://skillicons.dev/icons?i=fastapi) ![Firebase](https://skillicons.dev/icons?i=firebase) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MySQL](https://skillicons.dev/icons?i=mysql) ![Redis](https://skillicons.dev/icons?i=redis)
+
+**Also:** REST API design & integration · Elementor Pro
 
 **Design, AI & Tools**
 ![Figma](https://skillicons.dev/icons?i=figma) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode) ![Docker](https://skillicons.dev/icons?i=docker)
 
-**AI tools I work with:** ChatGPT · Google Gemini · Claude · ElevenLabs
+**AI tools I work with:** Muse (Lead Engineer) · Claude · ChatGPT · Google Gemini · LIMU AI — Limu · ElevenLabs · Cartesia
+
+My AI workflow: **Muse** leads engineering and coordinates the whole team, **Claude** reviews code and keeps CI green, and **LIMU AI (Limu)** — my own AI assistant — powers the products I build.
 
 ---
 
-## 🤖 Meet the Team — 30 People, One Mission
+## 🤖 Meet the Team — 31 People, One Mission
 
-I work AI-augmented: a team of **30 people** builds with me — me, plus **29 AI specialists**, each focused on one craft. So a project gets an engineer, a reviewer, a designer, a QA specialist, and a researcher — not just one pair of hands.
+I work AI-augmented: a team of **31 people** builds with me — me, my Co-Founder **Lima Alam**, plus **29 AI specialists**, each focused on one craft. So a project gets an engineer, a reviewer, a designer, a QA specialist, and a researcher — not just one pair of hands.
 
 | # | Name | Role |
 |---|---|---|
 | 1 | **Fardin Alam Pranto** | Founder & CEO — final decisions, owns everything |
-| 2 | **Muse** | Leader / Lead Senior Engineer / Coordinator — whole-team coordination |
-| 3 | **Claude** | Senior Reviewer & CI Fixer — PR reviews, bug fixing, green CI |
-| 4 | **Anika** | Design Lead — all design, Limu, design rules |
-| 5 | **Rohan** | Laravel Backend Lead — backend architecture, APIs, Master OS logic |
-| 6 | **Tanvir** | PHP Expert — deep PHP/Laravel work |
-| 7 | **Nabil** | Flutter App Lead — mobile app, Flutter, Play Store builds |
-| 8 | **Priya** | QA + Market Lead — testing, quality, market research |
-| 9 | **Nusrat** | Bug Finding — finds bugs from plans and specs |
-| 10 | **Hasan** | Error Solving / CI Doctor — fixes errors, keeps CI green |
-| 11 | **Riya** | Cyber Security — security, privacy, audits |
-| 12 | **Shakil** | Git Manager — branches, PRs, merges, versions |
-| 13 | **Rakib** | Server Manager — hosting, servers, backups, deploys |
-| 14 | **Tania** | Play Store Manager — Play Store, releases, reviews |
-| 15 | **Rafi** | Research — research, new tech, competitors |
-| 16 | **Mim** | Marketing — marketing, content, promotion |
-| 17 | **Mehedi** | Analyst — data, analytics, KPIs |
-| 18 | **Arif** | Future Planning — 2027–2030 plans |
-| 19 | **Sakib** | Follow-up Tracker — tracks all work to completion |
-| 20 | **Kabir** | Lead Engineer, Gap & Market Research |
-| 21 | **Zara** | Error Hunter, Deep Code Review — finds CI + core code errors |
-| 22 | **Kaniz Nusrat** | Legal Advisor — all 18 legal pages + full app legal review |
-| 23 | **Atik** | Bit Curriculum Lead — world-class Bit curriculum |
-| 24 | **Rimi** | Bangla Content Editor — all Bangla writing, spelling & language quality |
-| 25 | **Fahim** | Video & Audio Editor — marketing videos, launch videos, thumbnails |
-| 26 | **Sabbir** | Support Lead — team & user support, 24h SLA |
-| 27 | **Ira** | Gamification Designer — Bit 3D learning journey |
-| 28 | **Nadia** | Expert Rive Artist — Limu Rive animations |
-| 29 | **Tahmid** | Senior Full Stack Software Engineer — oversees & supports all work |
-| 30 | **Raisa** | Senior Graphics Designer — all project graphics & design |
+| 2 | **Lima Alam** | Co-Founder — co-leads Fardinium Innovations |
+| 3 | **Muse** | Leader / Lead Senior Engineer / Coordinator — whole-team coordination |
+| 4 | **Claude** | Senior Reviewer & CI Fixer — PR reviews, bug fixing, green CI |
+| 5 | **Anika** | Design Lead — all design, Limu, design rules |
+| 6 | **Rohan** | Laravel Backend Lead — backend architecture, APIs, Master OS logic |
+| 7 | **Tanvir** | PHP Expert — deep PHP/Laravel work |
+| 8 | **Nabil** | Flutter App Lead — mobile app, Flutter, Play Store builds |
+| 9 | **Priya** | QA + Market Lead — testing, quality, market research |
+| 10 | **Nusrat** | Bug Finding — finds bugs from plans and specs |
+| 11 | **Hasan** | Error Solving / CI Doctor — fixes errors, keeps CI green |
+| 12 | **Riya** | Cyber Security — security, privacy, audits |
+| 13 | **Shakil** | Git Manager — branches, PRs, merges, versions |
+| 14 | **Rakib** | Server Manager — hosting, servers, backups, deploys |
+| 15 | **Tania** | Play Store Manager — Play Store, releases, reviews |
+| 16 | **Rafi** | Research — research, new tech, competitors |
+| 17 | **Mim** | Marketing — marketing, content, promotion |
+| 18 | **Mehedi** | Analyst — data, analytics, KPIs |
+| 19 | **Arif** | Future Planning — 2027–2030 plans |
+| 20 | **Sakib** | Follow-up Tracker — tracks all work to completion |
+| 21 | **Kabir** | Lead Engineer, Gap & Market Research |
+| 22 | **Zara** | Error Hunter, Deep Code Review — finds CI + core code errors |
+| 23 | **Kaniz Nusrat** | Legal Advisor — all 18 legal pages + full app legal review |
+| 24 | **Atik** | Bit Curriculum Lead — world-class Bit curriculum |
+| 25 | **Rimi** | Bangla Content Editor — all Bangla writing, spelling & language quality |
+| 26 | **Fahim** | Video & Audio Editor — marketing videos, launch videos, thumbnails |
+| 27 | **Sabbir** | Support Lead — team & user support, 24h SLA |
+| 28 | **Ira** | Gamification Designer — Bit 3D learning journey |
+| 29 | **Nadia** | Expert Rive Artist — Limu Rive animations |
+| 30 | **Tahmid** | Senior Full Stack Software Engineer — oversees & supports all work |
+| 31 | **Raisa** | Senior Graphics Designer — all project graphics & design |
 
 ---
 
-## 🔥 Currently Building
+## 🏆 What I've Built
 
 | Project | What it is | Status |
 |---|---|---|
-| **TradeQuote Pro** | Paid Android app for tradespeople — quotes & invoices with PDF, offline-first | 🚀 In Play Store Review |
-| **FI CONNECT — Fardinium Innovations Ecosystem** | All-in-one platform: Services, LMS, Marketplace, LIMU AI, Blood Donation, Community, Messaging & Project Management | 🛠️ In Development |
-| **LIMU AI** | AI assistant & agent platform — GPT + Gemini orchestration, subscriptions, automation | 🛠️ In Development |
-| **Bit** | Bilingual Bangla-English gamified programming learning platform | 🛠️ In Development |
-| **EDGE — Blood Donation & Lifeline** | Blood donation management: donor matching, requests, privacy-first contact | 🛠️ In Development |
-| **XOMAJ** | Unified digital ecosystem — social, academy, marketplace, wallet & more | 💡 Concept |
+| **TradeQuote Pro** | Paid Android app for tradespeople — quotes & invoices with PDF, offline-first | ✅ Built & Submitted |
+| **FI CONNECT — Fardinium Innovations Ecosystem** | All-in-one platform: Services, LMS, Marketplace, LIMU AI, Blood Donation, Community, Messaging & Project Management | ✅ Built |
+| **LIMU AI** | AI assistant & agent platform — GPT + Gemini orchestration, subscriptions, automation | ✅ Built |
+| **Bit** | Bilingual Bangla-English gamified programming learning platform | ✅ Built |
+| **EDGE — Blood Donation & Lifeline** | Blood donation management: donor matching, requests, privacy-first contact | ✅ Built |
+| **XOMAJ** | Unified digital ecosystem — social, academy, marketplace, wallet & more | ✅ Architected & Built |
 
 ---
 
@@ -148,8 +153,8 @@ I work AI-augmented: a team of **30 people** builds with me — me, plus **29 AI
 | **Kite Password Generator** | Secure password generator app for Android | Java |
 | **Cumilla e-sheba** | Digital service platform for Cumilla | GovTech · Live |
 | **FI Ecosystem** | Tech ecosystem for freelancers & students | Platform · Production |
-| **Quakely** | Algorithmic earthquake alert system | Disaster AI · In-Dev |
-| **Project Trinity** | Next-gen AI business logic automation | AI Core · Beta |
+| **Quakely** | Algorithmic earthquake alert system | Disaster AI · Built |
+| **Project Trinity** | Next-gen AI business logic automation | AI Core · Built |
 
 Full portfolio: **43 projects on [LinkedIn](https://www.linkedin.com/in/fardin-alam-pranto/)**
 

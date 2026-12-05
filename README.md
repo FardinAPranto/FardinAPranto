@@ -22,6 +22,11 @@ Cumilla, Bangladesh 🇧🇩 · Building world-class software from Bangladesh, f
 
 I'm **Fardin Alam Pranto**, a software engineer and technology entrepreneur working in software development **since 2017**. In **2019** I founded **Fardinium Innovations** — a software & IT company that designs, builds, and ships websites, Android & iOS apps, e-commerce platforms, business automation systems, and AI-powered products for clients in Bangladesh and abroad.
 
+<div align="center">
+  <img src="workspace.jpg" alt="My workspace — building Fardinium Innovations" width="100%">
+  <p><i>My workspace — where Fardinium Innovations is built, from Cumilla to the world.</i></p>
+</div>
+
 My work is simple to describe and hard to do well: **take a business problem, build the right software for it, and keep it running.** I don't just write code — I build products, from the first idea to launch and beyond. My expertise spans **full-stack web, Android & iOS apps, e-commerce, business automation, and AI-powered systems**. Since 2017 I have delivered **1200+ projects** — from microfinance and pharmacy systems to NGO portals, school websites, POS systems, and marketplace apps.
 
 - 🚀 **Built & shipped:** TradeQuote Pro, LIMU AI, Bit, and the unified Fardinium Innovations Platform

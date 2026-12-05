@@ -25,7 +25,7 @@ I'm **Fardin Alam Pranto**, a software engineer and technology entrepreneur work
 My work is simple to describe and hard to do well: **take a business problem, build the right software for it, and keep it running.** I don't just write code — I build products, from the first idea to launch and beyond. My expertise spans **full-stack web, Android & iOS apps, e-commerce, business automation, and AI-powered systems**. Since 2017 I have delivered **1200+ projects** — from microfinance and pharmacy systems to NGO portals, school websites, POS systems, and marketplace apps.
 
 - 🚀 **Built & shipped:** TradeQuote Pro, LIMU AI, Bit, and the unified Fardinium Innovations Platform
-- 🤖 **Working style:** AI-augmented — a 31-member team (my Co-Founder + 29 AI specialists, led by Muse) supports engineering, review, design, QA, research & legal, so every project gets senior-level attention
+- 🤖 **Working style:** AI-augmented — a 32-member team (my Co-Founder + Advisor + 29 AI specialists, led by Muse) supports engineering, review, design, QA, research & legal, so every project gets senior-level attention
 - 💬 **Ask me about:** Flutter · Laravel · Android · AI Integration · E-commerce · Business Automation · REST APIs
 - 📫 **Contact:** fardinalam522@gmail.com
 
@@ -88,43 +88,44 @@ My AI workflow: **Muse** leads engineering and coordinates the whole team, **Cla
 
 ---
 
-## 🤖 Meet the Team — 31 People, One Mission
+## 🤖 Meet the Team — 32 People, One Mission
 
-I work AI-augmented: a team of **31 people** builds with me — me, my Co-Founder **Lima Alam**, plus **29 AI specialists**, each focused on one craft. So a project gets an engineer, a reviewer, a designer, a QA specialist, and a researcher — not just one pair of hands.
+I work AI-augmented: a team of **32 people** builds with me — me, my Co-Founder **Lima Alam**, our Advisor **Jihadul Alam Shanto**, plus **29 AI specialists**, each focused on one craft. So a project gets an engineer, a reviewer, a designer, a QA specialist, and a researcher — not just one pair of hands.
 
 | # | Name | Role |
 |---|---|---|
 | 1 | **Fardin Alam Pranto** | Founder & CEO — final decisions, owns everything |
 | 2 | **Lima Alam** | Co-Founder — co-leads Fardinium Innovations |
-| 3 | **Muse** | Leader / Lead Senior Engineer / Coordinator — whole-team coordination |
-| 4 | **Claude** | Senior Reviewer & CI Fixer — PR reviews, bug fixing, green CI |
-| 5 | **Anika** | Design Lead — all design, Limu, design rules |
-| 6 | **Rohan** | Laravel Backend Lead — backend architecture, APIs, Master OS logic |
-| 7 | **Tanvir** | PHP Expert — deep PHP/Laravel work |
-| 8 | **Nabil** | Flutter App Lead — mobile app, Flutter, Play Store builds |
-| 9 | **Priya** | QA + Market Lead — testing, quality, market research |
-| 10 | **Nusrat** | Bug Finding — finds bugs from plans and specs |
-| 11 | **Hasan** | Error Solving / CI Doctor — fixes errors, keeps CI green |
-| 12 | **Riya** | Cyber Security — security, privacy, audits |
-| 13 | **Shakil** | Git Manager — branches, PRs, merges, versions |
-| 14 | **Rakib** | Server Manager — hosting, servers, backups, deploys |
-| 15 | **Tania** | Play Store Manager — Play Store, releases, reviews |
-| 16 | **Rafi** | Research — research, new tech, competitors |
-| 17 | **Mim** | Marketing — marketing, content, promotion |
-| 18 | **Mehedi** | Analyst — data, analytics, KPIs |
-| 19 | **Arif** | Future Planning — 2027–2030 plans |
-| 20 | **Sakib** | Follow-up Tracker — tracks all work to completion |
-| 21 | **Kabir** | Lead Engineer, Gap & Market Research |
-| 22 | **Zara** | Error Hunter, Deep Code Review — finds CI + core code errors |
-| 23 | **Kaniz Nusrat** | Legal Advisor — all 18 legal pages + full app legal review |
-| 24 | **Atik** | Bit Curriculum Lead — world-class Bit curriculum |
-| 25 | **Rimi** | Bangla Content Editor — all Bangla writing, spelling & language quality |
-| 26 | **Fahim** | Video & Audio Editor — marketing videos, launch videos, thumbnails |
-| 27 | **Sabbir** | Support Lead — team & user support, 24h SLA |
-| 28 | **Ira** | Gamification Designer — Bit 3D learning journey |
-| 29 | **Nadia** | Expert Rive Artist — Limu Rive animations |
-| 30 | **Tahmid** | Senior Full Stack Software Engineer — oversees & supports all work |
-| 31 | **Raisa** | Senior Graphics Designer — all project graphics & design |
+| 3 | **Jihadul Alam Shanto** | Advisor — guides Fardinium Innovations |
+| 4 | **Muse** | Leader / Lead Senior Engineer / Coordinator — whole-team coordination |
+| 5 | **Claude** | Senior Reviewer & CI Fixer — PR reviews, bug fixing, green CI |
+| 6 | **Anika** | Design Lead — all design, Limu, design rules |
+| 7 | **Rohan** | Laravel Backend Lead — backend architecture, APIs, Master OS logic |
+| 8 | **Tanvir** | PHP Expert — deep PHP/Laravel work |
+| 9 | **Nabil** | Flutter App Lead — mobile app, Flutter, Play Store builds |
+| 10 | **Priya** | QA + Market Lead — testing, quality, market research |
+| 11 | **Nusrat** | Bug Finding — finds bugs from plans and specs |
+| 12 | **Hasan** | Error Solving / CI Doctor — fixes errors, keeps CI green |
+| 13 | **Riya** | Cyber Security — security, privacy, audits |
+| 14 | **Shakil** | Git Manager — branches, PRs, merges, versions |
+| 15 | **Rakib** | Server Manager — hosting, servers, backups, deploys |
+| 16 | **Tania** | Play Store Manager — Play Store, releases, reviews |
+| 17 | **Rafi** | Research — research, new tech, competitors |
+| 18 | **Mim** | Marketing — marketing, content, promotion |
+| 19 | **Mehedi** | Analyst — data, analytics, KPIs |
+| 20 | **Arif** | Future Planning — 2027–2030 plans |
+| 21 | **Sakib** | Follow-up Tracker — tracks all work to completion |
+| 22 | **Kabir** | Lead Engineer, Gap & Market Research |
+| 23 | **Zara** | Error Hunter, Deep Code Review — finds CI + core code errors |
+| 24 | **Kaniz Nusrat** | Legal Advisor — all 18 legal pages + full app legal review |
+| 25 | **Atik** | Bit Curriculum Lead — world-class Bit curriculum |
+| 26 | **Rimi** | Bangla Content Editor — all Bangla writing, spelling & language quality |
+| 27 | **Fahim** | Video & Audio Editor — marketing videos, launch videos, thumbnails |
+| 28 | **Sabbir** | Support Lead — team & user support, 24h SLA |
+| 29 | **Ira** | Gamification Designer — Bit 3D learning journey |
+| 30 | **Nadia** | Expert Rive Artist — Limu Rive animations |
+| 31 | **Tahmid** | Senior Full Stack Software Engineer — oversees & supports all work |
+| 32 | **Raisa** | Senior Graphics Designer — all project graphics & design |
 
 ---
 
